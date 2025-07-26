@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/Portf-lio/sw.js', { scope: '/Portf-lio/' })})}

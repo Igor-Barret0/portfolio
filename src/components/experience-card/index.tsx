@@ -1,6 +1,7 @@
 import React, { Fragment } from 'react';
 import { SanitizedExperience } from '../../interfaces/sanitized-config';
 import { skeleton } from '../../utils';
+import styles from './ExperienceCard.module.css';
 
 const ListItem = ({
   time,
@@ -14,10 +15,7 @@ const ListItem = ({
   companyLink?: string;
 }) => (
   <li className="mb-5 ml-4">
-    <div
-      className="absolute w-2 h-2 bg-base-300 rounded-full border border-base-300 mt-1.5"
-      style={{ left: '-4.5px' }}
-    ></div>
+    <div className={styles.timelineDot}></div>
     <div className="my-0.5 text-xs">{time}</div>
     <h3 className="font-semibold">{position}</h3>
     <div className="mb-4 font-normal">

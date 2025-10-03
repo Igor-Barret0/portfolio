@@ -65,7 +65,7 @@ const CONFIG = {
   },
   resume: {
     fileUrl:
-      'https://docs.google.com/document/d/1jAXsUtOGDRff5vh3Zt7oM5PVqZm_IEtt/edit?usp=drive_link&ouid=115471461113663628545&rtpof=true&sd=true', // Empty fileUrl will hide the `Download Resume` button.
+      'https://docs.google.com/document/d/1mt8e0cRw3JIyHvRcsF5W7cixngsbHwJr/edit?usp=drive_link&ouid=115471461113663628545&rtpof=true&sd=true', // Empty fileUrl will hide the `Download Resume` button.
   },
   skills: [
     'JavaScript',
@@ -87,11 +87,11 @@ const CONFIG = {
       companyLink: 'https://seduc.se.gov.br/',
     },
     {
-      company: 'Viação Atalaia LTDA',
-      position: 'Aprendiz',
-      from: '10/01/2024',
-      to: '24/04/2025',
-      companyLink: 'https://viacaoatalaia.com.br/',
+      company: 'DEL Tech LTDA',
+      position: 'Técnico de Sistema I',
+      from: '03/09/2025',
+      to: '03/10/2025',
+      companyLink: '',
     },
   ],
   educations: [

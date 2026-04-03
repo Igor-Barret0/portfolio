@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import { skeleton } from '../../utils';
 
 const SkillCard = ({
@@ -20,6 +21,7 @@ const SkillCard = ({
     return array;
   };
 
+  const { t } = useTranslation();
   return (
     <div className="card shadow-lg card-sm bg-base-100">
       <div className="card-body">
@@ -28,7 +30,7 @@ const SkillCard = ({
             {loading ? (
               skeleton({ widthCls: 'w-32', heightCls: 'h-8' })
             ) : (
-              <span className="text-base-content opacity-70">Tech Stack</span>
+              <span className="text-base-content opacity-70">{t('techStack')}</span>
             )}
           </h5>
         </div>

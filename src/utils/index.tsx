@@ -126,6 +126,7 @@ export const getSanitizedConfig = (
         displayAvatarRing: config?.themeConfig?.displayAvatarRing ?? true,
         themes: config?.themeConfig?.themes || DEFAULT_THEMES,
       },
+      bio: config?.bio,
       footer: config?.footer,
       enablePWA: config?.enablePWA ?? true,
     };

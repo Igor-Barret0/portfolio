@@ -107,7 +107,7 @@ const GitProfile = ({ config }: { config: Config }) => {
       setProfile({
         avatar: data.avatar_url,
         name: data.name || ' ',
-        bio: data.bio || '',
+        bio: sanitizedConfig.bio || data.bio || '',
         location: data.location || '',
         company: data.company || '',
       });

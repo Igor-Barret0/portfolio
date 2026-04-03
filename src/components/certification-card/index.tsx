@@ -1,4 +1,5 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 import { SanitizedCertification } from '../../interfaces/sanitized-config';
 import { skeleton } from '../../utils';
 
@@ -58,6 +59,7 @@ const CertificationCard = ({
     return array;
   };
 
+  const { t } = useTranslation();
   return (
     <div className="card shadow-lg card-sm bg-base-100">
       <div className="card-body">
@@ -67,7 +69,7 @@ const CertificationCard = ({
               skeleton({ widthCls: 'w-32', heightCls: 'h-8' })
             ) : (
               <span className="text-base-content opacity-70">
-                Certification
+                {t('courses')}
               </span>
             )}
           </h5>

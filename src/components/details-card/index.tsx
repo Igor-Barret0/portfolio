@@ -27,6 +27,7 @@ import {
   SanitizedGithub,
   SanitizedSocial,
 } from '../../interfaces/sanitized-config';
+import { useTranslation } from 'react-i18next';
 import { skeleton } from '../../utils';
 
 type Props = {
@@ -151,6 +152,7 @@ const OrganizationItem: React.FC<{
  * @return {JSX.Element} The details card component.
  */
 const DetailsCard = ({ profile, loading, social, github }: Props) => {
+  const { t } = useTranslation();
   const renderSkeleton = () => {
     const array = [];
     for (let index = 0; index < 4; index++) {
@@ -179,14 +181,14 @@ const DetailsCard = ({ profile, loading, social, github }: Props) => {
               {profile.location && (
                 <ListItem
                   icon={<MdLocationOn />}
-                  title="Based in:"
+                  title={t('basedIn')}
                   value={profile.location}
                 />
               )}
               {profile.company && (
                 <OrganizationItem
                   icon={<FaBuilding />}
-                  title="Organization:"
+                  title={t('organization')}
                   value={profile.company}
                   link={
                     isCompanyMention(profile.company.trim())

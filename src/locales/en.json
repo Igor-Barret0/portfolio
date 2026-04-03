@@ -1,0 +1,20 @@
+{
+  "downloadResume": "Download Resume",
+  "basedIn": "Based in:",
+  "organization": "Organization:",
+  "experience": "Experience",
+  "education": "Education",
+  "techStack": "Tech Stack",
+  "courses": "Courses",
+  "theme": "Theme",
+  "default": "Default",
+  "changeTheme": "Change Theme",
+  "talkToMe": "Talk to me",
+  "yourName": "Your name",
+  "yourEmail": "Your email",
+  "yourMessage": "Your message",
+  "sending": "Sending...",
+  "send": "Send",
+  "messageSent": "Message sent successfully!",
+  "messageError": "An error occurred while sending your message. Please try again."
+}

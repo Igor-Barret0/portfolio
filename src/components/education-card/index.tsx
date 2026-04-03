@@ -1,4 +1,5 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 import { SanitizedEducation } from '../../interfaces/sanitized-config';
 import { skeleton } from '../../utils';
 
@@ -52,6 +53,7 @@ const EducationCard = ({
     return array;
   };
 
+  const { t } = useTranslation();
   return (
     <div className="card shadow-lg card-sm bg-base-100">
       <div className="card-body">
@@ -60,7 +62,7 @@ const EducationCard = ({
             {loading ? (
               skeleton({ widthCls: 'w-32', heightCls: 'h-8' })
             ) : (
-              <span className="text-base-content opacity-70">Education</span>
+              <span className="text-base-content opacity-70">{t('education')}</span>
             )}
           </h5>
         </div>

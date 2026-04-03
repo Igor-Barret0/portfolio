@@ -1,8 +1,10 @@
 import { RiDice4Line } from 'react-icons/ri';
+import { useTranslation } from 'react-i18next';
 import { SanitizedThemeConfig } from '../../interfaces/sanitized-config';
 import { LOCAL_STORAGE_KEY_NAME } from '../../constants';
 import { skeleton } from '../../utils';
 import { MouseEvent } from 'react';
+import LanguageSwitcher from '../language-switcher';
 
 /**
  * Renders a theme changer component.
@@ -25,6 +27,7 @@ const ThemeChanger = ({
   loading: boolean;
   themeConfig: SanitizedThemeConfig;
 }) => {
+  const { t } = useTranslation();
   const changeTheme = (
     e: MouseEvent<HTMLAnchorElement>,
     selectedTheme: string,
@@ -51,18 +54,19 @@ const ThemeChanger = ({
                 className: 'mb-1',
               })
             ) : (
-              <span className="text-base-content opacity-70">Theme</span>
+              <span className="text-base-content opacity-70">{t('theme')}</span>
             )}
           </h5>
           <span className="text-base-content/50 capitalize text-sm">
             {loading
               ? skeleton({ widthCls: 'w-16', heightCls: 'h-5' })
               : theme === themeConfig.defaultTheme
-                ? 'Default'
+                ? t('default')
                 : theme}
           </span>
         </div>
-        <div className="flex-0">
+        <div className="flex-0 flex items-center gap-1">
+          {!loading && <LanguageSwitcher />}
           {loading ? (
             skeleton({
               widthCls: 'w-12',
@@ -70,7 +74,7 @@ const ThemeChanger = ({
               className: 'mr-6',
             })
           ) : (
-            <div title="Change Theme" className="dropdown dropdown-end">
+            <div title={t('changeTheme')} className="dropdown dropdown-end">
               <div
                 tabIndex={0}
                 className="btn btn-ghost m-1 normal-case opacity-50 text-base-content flex items-center whitespace-nowrap"
@@ -95,7 +99,7 @@ const ThemeChanger = ({
                         className={`${theme === item ? 'active' : ''}`}
                       >
                         <span className="opacity-60 capitalize">
-                          {item === themeConfig.defaultTheme ? 'Default' : item}
+                          {item === themeConfig.defaultTheme ? t('default') : item}
                         </span>
                       </a>
                     </li>

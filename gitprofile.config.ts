@@ -26,6 +26,9 @@ const CONFIG = {
             'Igor-Barret0/Portf-lio01',
             'Igor-Barret0/Igor-Barret0',
             'Igor-Barret0/Portf-lio',
+            'Igor-Barret0/Atos-Capital',
+            'Igor-Barret0/CAD',
+            'Igor-Barret0/SEFAZ_dados',
           ], // Estes projetos não serão exibidos
         },
       },
@@ -39,9 +42,9 @@ const CONFIG = {
       // To hide the `External Projects` section, keep it empty.
       projects: [
         {
-          title: 'Getinfo',
+          title: 'Contract-Info',
           description:
-            'Sistema para centralizar e automatizar a gestão do ciclo de vida de contratos, desde sua celebração até o encerramento.',
+            'Sistema web para gestão do ciclo de vida de contratos: criação, acompanhamento de status, controle de prazos e atualizações contratuais. Interface responsiva com foco em usabilidade.',
           imageUrl: './getinfo.png',
           link: 'https://getinfo-seven.vercel.app',
         },
@@ -56,83 +59,93 @@ const CONFIG = {
       ],
     },
   },
+  bio: 'Desenvolvedor de software júnior com experiência prática em automação de processos e desenvolvimento web. Atuo como estagiário de TI na SEFAZ/SE, onde desenvolvo integrações com APIs REST, automações com Power Automate e scripts Python para análise de dados. Tenho domínio em TypeScript, JavaScript, React e Java, com projetos reais publicados. Apaixonado por tecnologia e em constante evolução.',
   seo: { title: 'Portfolio of Igor Barreto', description: '', imageURL: '' },
   social: {
-    linkedin: 'linkedin.com/in/igor-barreto-135ab2281/',
+    linkedin: 'igor-barreto-fagundes-b8086b389',
     discord: '1332680356175937571',
     Github: 'https://github.com/Igor-Barret0',
     email: 'ig0r.barr3to@gmail.com',
   },
   resume: {
     fileUrl:
-      'https://docs.google.com/document/d/1mt8e0cRw3JIyHvRcsF5W7cixngsbHwJr/edit?usp=drive_link&ouid=115471461113663628545&rtpof=true&sd=true', // Empty fileUrl will hide the `Download Resume` button.
+      'https://drive.google.com/uc?export=download&id=1PVyIrZGgPv2efcexGM7AxB9Jd5z-TRST', // Empty fileUrl will hide the `Download Resume` button.
   },
   skills: [
     'JavaScript',
     'TypeScript',
     'React.js',
     'Node.js',
-    'MySQL',
-    'Git',
     'Python',
+    'Java',
+    'HTML',
     'CSS',
-    'JAVA',
+    'SQL',
+    'PostgreSQL',
+    'Git',
+    'Postman',
+    'Power Automate',
+    'Power Apps',
   ],
   experiences: [
     {
-      company: 'Secretaria de Estado da Educação',
-      position: 'Estagiário',
-      from: '10/03/2025',
+      company: 'Secretaria de Estado da Fazenda de Sergipe (SEFAZ/SE)',
+      position: 'Estagiário de Tecnologia da Informação',
+      from: 'Janeiro 2026',
       to: 'Atual',
-      companyLink: 'https://seduc.se.gov.br/',
+      companyLink: 'https://www.sefaz.se.gov.br/',
+      description:
+        'Desenvolvimento de automações com Power Automate e Power Apps. Integração de APIs REST (Moodle, Microsoft Graph) com Python para sincronização de dados em planilhas SharePoint. Criação de scripts com pandas para cruzamento de bases de dados de pessoal.',
     },
     {
-      company: 'DEL Tech LTDA',
-      position: 'Técnico de Sistema I',
-      from: '03/09/2025',
-      to: '03/10/2025',
+      company: 'Del Tech Ltda',
+      position: 'Técnico de Suporte I',
+      from: 'Setembro 2025',
+      to: 'Outubro 2025',
       companyLink: '',
+      description:
+        'Monitoramento de sistemas bancários em tempo real, suporte técnico a usuários internos e elaboração de relatórios técnicos de ocorrências.',
     },
   ],
   educations: [
     {
       institution: 'Universidade Tiradentes',
       institutionLink: 'https://www.unit.br/',
-      degree: 'Ciência de Computação',
-      from: '2023',
+      degree: 'Bacharelado em Ciência da Computação',
+      from: '2021',
       to: '2027',
     },
   ],
   certifications: [
     {
-      body: 'ADA TECH',
+      body: 'Ada Tech',
+      name: 'Introdução à Plataforma Node.js',
+      year: '20/06/2025',
+    },
+    {
+      body: 'Ada Tech',
       name: 'Banco de Dados',
       year: '15/06/2025',
     },
     {
-      body: 'ADA TECH',
-      name: 'Introdução a Plataforma Node.js',
-      year: '20/06/2025',
-    },
-    {
-      body: 'ADA TECH',
-      name: 'Introdução ao Google Cloud',
-      year: '26/03/2023',
-    },
-    {
-      body: 'ADA TECH',
-      name: 'Linguagem de Programação JAVA',
+      body: 'Ada Tech',
+      name: 'Linguagem de Programação Java',
       year: '01/06/2025',
     },
     {
-      body: 'ADA TECH',
+      body: 'Ada Tech',
+      name: 'GIT e Versionamento',
+      year: '03/04/2025',
+    },
+    {
+      body: 'Ada Tech',
       name: 'Linguagem de Programação Python',
       year: '01/03/2025',
     },
     {
-      body: 'ADA TECH',
-      name: 'GIT e Versionamento',
-      year: '03/04/2025',
+      body: 'Ada Tech',
+      name: 'Introdução ao Google Cloud',
+      year: '26/03/2023',
     },
   ],
   // Display articles from your medium or dev account. (Optional)

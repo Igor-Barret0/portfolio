@@ -221,6 +221,7 @@ interface Experience {
   from: string;
   to: string;
   companyLink?: string;
+  description?: string;
 }
 
 interface Certification {
@@ -316,6 +317,11 @@ interface Config {
    * GitHub config
    */
   github: Github;
+
+  /**
+   * Bio override (replaces GitHub profile bio)
+   */
+  bio?: string;
 
   /**
    * Vite's base url

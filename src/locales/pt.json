@@ -1,0 +1,20 @@
+{
+  "downloadResume": "Baixar Currículo",
+  "basedIn": "Localização:",
+  "organization": "Organização:",
+  "experience": "Experiência",
+  "education": "Educação",
+  "techStack": "Tecnologias",
+  "courses": "Cursos",
+  "theme": "Tema",
+  "default": "Padrão",
+  "changeTheme": "Mudar Tema",
+  "talkToMe": "Fale comigo",
+  "yourName": "Seu nome",
+  "yourEmail": "Seu email",
+  "yourMessage": "Sua mensagem",
+  "sending": "Enviando...",
+  "send": "Enviar",
+  "messageSent": "Mensagem enviada com sucesso!",
+  "messageError": "Ocorreu um erro ao enviar sua mensagem. Tente novamente."
+}

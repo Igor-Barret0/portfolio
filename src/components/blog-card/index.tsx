@@ -1,4 +1,5 @@
 import { ChangeEvent, FormEvent, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { FaUser, FaEnvelope, FaCommentDots, FaPaperPlane } from 'react-icons/fa';
 
 // ✅ Definindo o tipo das props que o BlogCard deve aceitar
@@ -7,6 +8,7 @@ type BlogCardProps = {
 };
 
 const BlogCard = ({ loading }: BlogCardProps) => {
+  const { t } = useTranslation();
   const [form, setForm] = useState({ nome: '', email: '', mensagem: '' });
   const [enviado, setEnviado] = useState(false);
 
@@ -33,10 +35,10 @@ const BlogCard = ({ loading }: BlogCardProps) => {
         setEnviado(true);
         setForm({ nome: '', email: '', mensagem: '' });
       } else {
-        alert('Ocorreu um erro ao enviar sua mensagem. Tente novamente.');
+        alert(t('messageError'));
       }
     } catch (error) {
-      alert('Ocorreu um erro ao enviar sua mensagem. Tente novamente.');
+      alert(t('messageError'));
     }
   };
 
@@ -45,11 +47,11 @@ const BlogCard = ({ loading }: BlogCardProps) => {
       <div className="card bg-gradient-to-br from-base-200 to-base-100 shadow-2xl border border-base-300 rounded-2xl">
         <div className="card-body p-10">
           <h3 className="text-2xl font-extrabold text-primary mb-6 flex items-center gap-2">
-            <FaPaperPlane className="text-primary" /> Fale comigo
+            <FaPaperPlane className="text-primary" /> {t('talkToMe')}
           </h3>
           {enviado ? (
             <div className="text-green-600 font-semibold text-lg text-center animate-pulse">
-              Mensagem enviada com sucesso!
+              {t('messageSent')}
             </div>
           ) : (
             <form className="flex flex-col gap-6" onSubmit={handleSubmit}>
@@ -58,7 +60,7 @@ const BlogCard = ({ loading }: BlogCardProps) => {
                 <input
                   type="text"
                   name="nome"
-                  placeholder="Seu nome"
+                  placeholder={t('yourName')}
                   value={form.nome}
                   onChange={handleChange}
                   className="input input-bordered pl-10 py-3 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary/50 transition-all w-full"
@@ -70,7 +72,7 @@ const BlogCard = ({ loading }: BlogCardProps) => {
                 <input
                   type="email"
                   name="email"
-                  placeholder="Seu email"
+                  placeholder={t('yourEmail')}
                   value={form.email}
                   onChange={handleChange}
                   className="input input-bordered pl-10 py-3 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary/50 transition-all w-full"
@@ -81,7 +83,7 @@ const BlogCard = ({ loading }: BlogCardProps) => {
                 <FaCommentDots className="absolute left-3 top-4 text-primary/70" />
                 <textarea
                   name="mensagem"
-                  placeholder="Sua mensagem"
+                  placeholder={t('yourMessage')}
                   value={form.mensagem}
                   onChange={handleChange}
                   className="textarea textarea-bordered pl-10 pt-4 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary/50 transition-all w-full min-h-[120px]"
@@ -93,7 +95,7 @@ const BlogCard = ({ loading }: BlogCardProps) => {
                 className="btn btn-primary btn-lg rounded-xl shadow-md hover:scale-105 transition-transform flex items-center gap-2 mx-auto px-8"
                 disabled={loading}
               >
-                <FaPaperPlane /> {loading ? 'Enviando...' : 'Enviar'}
+                <FaPaperPlane /> {loading ? t('sending') : t('send')}
               </button>
             </form>
           )}

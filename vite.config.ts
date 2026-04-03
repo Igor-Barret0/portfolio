@@ -6,7 +6,7 @@ import { createHtmlPlugin } from 'vite-plugin-html';
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  base: '/Portf-lio/',
+  base: '/portfolio/',
   plugins: [
     react(),
     createHtmlPlugin({

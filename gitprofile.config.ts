@@ -70,7 +70,7 @@ const CONFIG = {
   },
   resume: {
     fileUrl:
-      'https://drive.google.com/uc?export=download&id=1PVyIrZGgPv2efcexGM7AxB9Jd5z-TRST', // Empty fileUrl will hide the `Download Resume` button.
+      'https://drive.google.com/uc?export=download&id=1mxJcLVflatNyU2sAIXnD5wtBIJKPaycM', // Empty fileUrl will hide the `Download Resume` button.
   },
   skills: [
     'JavaScript',

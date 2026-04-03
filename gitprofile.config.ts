@@ -29,6 +29,7 @@ const CONFIG = {
             'Igor-Barret0/Atos-Capital',
             'Igor-Barret0/CAD',
             'Igor-Barret0/SEFAZ_dados',
+            'Igor-Barret0/portfolio',
           ], // Estes projetos não serão exibidos
         },
       },

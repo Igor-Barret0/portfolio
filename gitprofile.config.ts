@@ -70,7 +70,7 @@ const CONFIG = {
   },
   resume: {
     fileUrl:
-      'https://drive.google.com/uc?export=download&id=1mxJcLVflatNyU2sAIXnD5wtBIJKPaycM', // Empty fileUrl will hide the `Download Resume` button.
+      'https://drive.google.com/uc?export=download&id=1HjRtkj83kim1fAGODbYmVgov1KOarnV_', // Empty fileUrl will hide the `Download Resume` button.
   },
   skills: [
     'JavaScript',
@@ -105,7 +105,16 @@ const CONFIG = {
       to: 'Outubro 2025',
       companyLink: '',
       description:
-        'Monitoramento de sistemas bancários em tempo real, suporte técnico a usuários internos e elaboração de relatórios técnicos de ocorrências.',
+        'Atuei no monitoramento de sistemas em tempo real, com análise contínua de logs para identificação e tratamento preventivo de falhas operacionais. Utilizei PostgreSQL e SQL para consultas e análise de dados diretamente na base, apoiando o diagnóstico ágil de ocorrências. Trabalhei com RabbitMQ no acompanhamento de filas de mensagens, garantindo a continuidade dos fluxos de processamento. Realizei testes e validação de integrações via Postman e Insomnia, assegurando o funcionamento correto das APIs. A infraestrutura monitorada estava hospedada na Amazon Web Services (AWS), o que proporcionou contato prático com ambientes de nuvem em produção. Prestei suporte técnico direto a usuários internos, atuando no diagnóstico e resolução de incidentes, além de elaborar relatórios técnicos detalhados de ocorrências para registro e rastreabilidade das situações atendidas.',
+    },
+    {
+      company: 'Secretaria de Estado da Educação, do Esporte e da Cultura (SEDUC)',
+      position: 'Estagiário de Suporte de TI',
+      from: 'Março 2025',
+      to: 'Janeiro 2026',
+      companyLink: '',
+      description:
+        'Atuação na área de Tecnologia da Informação com foco em automação de processos, suporte técnico ao usuário e análise de dados. Contribuí para a modernização de fluxos internos por meio da automação de tarefas repetitivas, reduzindo retrabalho e otimizando a rotina das equipes. Prestei atendimento técnico a usuários internos, diagnosticando e solucionando problemas de software e sistemas. Participei de atividades de levantamento e análise de dados, apoiando a tomada de decisão com informações estruturadas.',
     },
   ],
   educations: [
